@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robots Challenge</title>
+    <style>
+        body {
+            background-color: rgb(172, 108, 233);
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: rgb(214, 16, 16);
+            margin-bottom: 20px;
+        }
+
+        .instructions {
+            background-color: rgb(72, 156, 230);
+            padding: 15px 20px;
+            border: 2px dashed rgb(0, 0, 0);
+            width: 600px;
+            text-align: center;
+            margin-bottom: 20px;
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+
+        #myCanvas {
+            border: 10px ridge rgb(100, 100, 100);
+            background-color: rgb(233, 192, 210);
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background-color: rgb(164, 67, 146);
+            border: none;
+            color: rgb(255, 255, 255);
+            padding: 12px 40px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: rgb(140, 50, 120);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Robot Challenge</h1>
+    <div class="instructions">
+        <p>INSTRUCTIONS: <mark>Move</mark> the robots around the factory</p>
+    </div>
+    <canvas id="myCanvas" width="800" height="600"></canvas>
+    <button onclick="clearArea();" type="reset">Clear Area</button>
+    <script src="main.js"></script>
+</body>
+
+</html>
